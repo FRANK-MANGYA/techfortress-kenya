@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TechFortress - Premium Electronics & Gadgets</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+  <header>
+    <div class="header-container">
+      <div class="logo">
+        <i class="fas fa-shield-alt"></i>
+        <h1>TechFortress</h1>
+      </div>
+      <nav class="main-nav">
+        <ul>
+          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="products.html">Products</a></li>
+          <li><a href="cart.html">Cart <span id="cart-count" class="cart-badge">0</span></a></li>
+          <li><a href="checkout.html">Checkout</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="mobile-menu-toggle">
+        <i class="fas fa-bars"></i>
+      </div>
+    </div>
+  </header>
+
+  <section class="hero-slider">
+    <div class="slider-container">
+      <div class="slide active">
+        <img src="https://images.unsplash.com/photo-1593640408182-31c70c8268f5?w=1920&q=80" alt="Premium Laptops">
+        <div class="slide-content">
+          <h2>Premium Laptops</h2>
+          <p>Discover powerful computing for work and play</p>
+          <a href="products.html" class="cta-button">Shop Laptops</a>
+        </div>
+      </div>
+      <div class="slide">
+        <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=1920&q=80" alt="Latest Smartphones">
+        <div class="slide-content">
+          <h2>Latest Smartphones</h2>
+          <p>Stay connected with cutting-edge technology</p>
+          <a href="products.html" class="cta-button">Shop Phones</a>
+        </div>
+      </div>
+      <div class="slide">
+        <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=1920&q=80" alt="Audio Excellence">
+        <div class="slide-content">
+          <h2>Audio Excellence</h2>
+          <p>Immerse yourself in superior sound quality</p>
+          <a href="products.html" class="cta-button">Shop Audio</a>
+        </div>
+      </div>
+      <div class="slide">
+  <img src="https://images.unsplash.com/photo-1618354691373-d851c5c4f1c9?w=1920&q=80" alt="Shop the Latest Trends">
+  <div class="slide-content">
+    <h2>Shop the Latest Trends</h2>
+    <p>Experience quality, variety, and unbeatable value with us.</p>
+    <a href="products.html" class="cta-button">Shop Now</a>
+  </div>
+</div>
+
+      <div class="slide">
+        <img src="images/download (1).jpg" alt="Smart Accessories">
+        <div class="slide-content">
+          <h2>Smart Accessories</h2>
+          <p>Enhance your tech experience</p>
+          <a href="products.html" class="cta-button">Shop Accessories</a>
+        </div>
+      </div>
+    </div>
+    
+    <button class="slider-nav prev"><i class="fas fa-chevron-left"></i></button>
+    <button class="slider-nav next"><i class="fas fa-chevron-right"></i></button>
+    <div class="slider-dots"></div>
+  </section>
+
+  <section class="welcome-section">
+    <div class="container">
+      <h2>Welcome to TechFortress</h2>
+      <p class="subtitle">Your Trusted Destination for Premium Electronics & Gadgets</p>
+      <div class="features-grid">
+        <div class="feature-card">
+          <i class="fas fa-shipping-fast"></i>
+          <h3>Fast Delivery</h3>
+          <p>Quick and reliable shipping to your doorstep</p>
+        </div>
+        <div class="feature-card">
+          <i class="fas fa-shield-alt"></i>
+          <h3>Authentic Products</h3>
+          <p>100% genuine electronics and gadgets</p>
+        </div>
+        <div class="feature-card">
+          <i class="fas fa-headset"></i>
+          <h3>24/7 Support</h3>
+          <p>Always here to assist you</p>
+        </div>
+        <div class="feature-card">
+          <i class="fas fa-award"></i>
+          <h3>Best Prices</h3>
+          <p>Competitive pricing on all products</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="featured-products">
+    <div class="container">
+      <h2>Featured Products</h2>
+      <p class="subtitle">Explore our handpicked selection of top electronics</p>
+      <div class="products-grid" id="featured-products-grid">
+      </div>
+      <div class="view-all-container">
+        <a href="products.html" class="view-all-btn">View All Products <i class="fas fa-arrow-right"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="categories-section">
+    <div class="container">
+      <h2>Shop by Category</h2>
+      <div class="categories-grid">
+        <div class="category-card">
+          <img src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=600&q=80" alt="Laptops">
+          <h3>Laptops</h3>
+          <a href="products.html#laptops" class="category-link">Browse <i class="fas fa-arrow-right"></i></a>
+        </div>
+        <div class="category-card">
+          <img src="https://images.unsplash.com/photo-1598327105666-5b89351aff97?w=600&q=80" alt="Smartphones">
+          <h3>Smartphones</h3>
+          <a href="products.html#phones" class="category-link">Browse <i class="fas fa-arrow-right"></i></a>
+        </div>
+        <div class="category-card">
+          <img src="https://images.unsplash.com/photo-1484704849700-f032a568e944?w=600&q=80" alt="Audio">
+          <h3>Audio Devices</h3>
+          <a href="products.html#audio" class="category-link">Browse <i class="fas fa-arrow-right"></i></a>
+        </div>
+        <div class="category-card">
+          <img src="https://images.unsplash.com/photo-1527864550417-7fd91fc51a46?w=600&q=80" alt="Accessories">
+          <h3>Accessories</h3>
+          <a href="products.html#accessories" class="category-link">Browse <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-content">
+      <div class="footer-section">
+        <div class="footer-logo">
+          <i class="fas fa-shield-alt"></i>
+          <h3>TechFortress</h3>
+        </div>
+        <p>Your trusted source for premium electronics and gadgets. Quality products, competitive prices, and exceptional service.</p>
+        <div class="social-links">
+  <a href="https://www.facebook.com/" target="_blank"><i class="fab fa-facebook"></i></a>
+  <a href="https://twitter.com/" target="_blank"><i class="fab fa-twitter"></i></a>
+  <a href="https://www.instagram.com/chosenfranks/?hl=en" target="_blank"><i class="fab fa-instagram"></i></a>
+  <a href="https://www.linkedin.com/" target="_blank"><i class="fab fa-linkedin"></i></a>
+</div>
+      <div class="footer-section">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="products.html">Products</a></li>
+          <li><a href="cart.html">Shopping Cart</a></li>
+          <li><a href="checkout.html">Checkout</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+      <div class="footer-section">
+        <h4>Customer Service</h4>
+        <ul>
+          <li><a href="#">Shipping Info</a></li>
+          <li><a href="#">Returns</a></li>
+          <li><a href="#">Warranty</a></li>
+          <li><a href="#">FAQ</a></li>
+          <li><a href="#">Support</a></li>
+        </ul>
+      </div>
+      <div class="footer-section">
+  <h4>Contact Info</h4>
+  <p>
+    <a href="tel:+254740612757">
+      <i class="fas fa-phone"></i> 0740612757
+    </a>
+  </p>
+  <p>
+    <a href="tel:+254700339194">
+      <i class="fas fa-phone"></i> 0700339194
+    </a>
+  </p>
+  <p>
+    <a href="mailto:info@techfortress.com">
+      <i class="fas fa-envelope"></i> info@techfortress.com
+    </a>
+  </p>
+  <p>
+    <a href="https://www.google.com/maps/place/Nairobi,+Kenya" target="_blank">
+      <i class="fas fa-map-marker-alt"></i> Nairobi, Kenya
+    </a>
+  </p>
+</div>
+</div>
+<div class="footer-bottom">
+  <p>&copy; 2025 TechFortress. All Rights Reserved.</p>
+</div>
+</footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
